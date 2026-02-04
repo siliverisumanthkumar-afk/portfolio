@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="S. Sumanth Kumar - Portfolio showcasing skills and projects with a hacker-themed design">
+    <title>S. Sumanth Kumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="bracket">&lt;</span>
+                <span class="logo-text">S.KUMAR</span>
+                <span class="bracket">/&gt;</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">[HOME]</a></li>
+                <li><a href="#about" class="nav-link">[ABOUT]</a></li>
+                <li><a href="#skills" class="nav-link">[SKILLS]</a></li>
+                <li><a href="#projects" class="nav-link">[PROJECTS]</a></li>
+                <li><a href="#contact" class="nav-link">[CONTACT]</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="glitch-container">
+                <h1 class="glitch" data-text="S. SUMANTH KUMAR">S. SUMANTH KUMAR</h1>
+            </div>
+            <div class="terminal-text">
+                <p class="typing-effect">
+                    <span class="prompt">$</span> <span id="typed-text"></span><span class="cursor-blink">|</span>
+                </p>
+            </div>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <span class="btn-text">INITIALIZE_CONTACT()</span>
+                    <span class="btn-glitch"></span>
+                </a>
+                <a href="#projects" class="btn btn-secondary">
+                    <span class="btn-text">VIEW_PROJECTS()</span>
+                    <span class="btn-glitch"></span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL_DOWN</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">[01]</span>
+                <span class="title-text">SYSTEM.INFO</span>
+            </h2>
+            <div class="about-content">
+                <div class="profile-container">
+                    <div class="profile-frame">
+                        <div class="scan-line"></div>
+                        <img src="profile.jpg" alt="S. Sumanth Kumar Profile" class="profile-img" id="profile-img">
+                        <div class="profile-overlay">
+                            <div class="overlay-grid"></div>
+                        </div>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">STATUS:</span>
+                            <span class="stat-value typing">ACTIVE</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">ROLE:</span>
+                            <span class="stat-value">DEVELOPER</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="code-line"><span class="keyword">class</span> <span class="class-name">Developer</span> {</p>
+                            <p class="code-line indent-1"><span class="keyword">constructor</span>() {</p>
+                            <p class="code-line indent-2"><span class="property">this.name</span> = <span class="string">"S. Sumanth Kumar"</span>;</p>
+                            <p class="code-line indent-2"><span class="property">this.location</span> = <span class="string">"India"</span>;</p>
+                            <p class="code-line indent-2"><span class="property">this.passion</span> = <span class="string">"Building innovative solutions"</span>;</p>
+                            <p class="code-line indent-2"><span class="property">this.mindset</span> = <span class="string">"Think like a hacker, build like an engineer"</span>;</p>
+                            <p class="code-line indent-1">}</p>
+                            <p class="code-line">}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">[02]</span>
+                <span class="title-text">TECH.STACK</span>
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="frontend">
+                    <div class="card-header">
+                        <span class="card-icon">💻</span>
+                        <h3 class="card-title">FRONTEND</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">React</div>
+                    </div>
+                </div>
+                <div class="skill-card" data-skill="backend">
+                    <div class="card-header">
+                        <span class="card-icon">⚙️</span>
+                        <h3 class="card-title">BACKEND</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">Databases</div>
+                        <div class="skill-item">APIs</div>
+                    </div>
+                </div>
+                <div class="skill-card" data-skill="tools">
+                    <div class="card-header">
+                        <span class="card-icon">🛠️</span>
+                        <h3 class="card-title">TOOLS</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">Git</div>
+                        <div class="skill-item">VS Code</div>
+                        <div class="skill-item">Terminal</div>
+                        <div class="skill-item">Linux</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">[03]</span>
+                <span class="title-text">PROJECTS.LOG</span>
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-number">PROJECT_01</div>
+                    <h3 class="project-title">Your Project Name</h3>
+                    <p class="project-desc">Add your project description here. Describe what technologies you used and what problems it solves.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">VIEW_CODE →</a>
+                        <a href="#" class="project-link">LIVE_DEMO →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-number">PROJECT_02</div>
+                    <h3 class="project-title">Your Project Name</h3>
+                    <p class="project-desc">Add your project description here. Describe what technologies you used and what problems it solves.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">VIEW_CODE →</a>
+                        <a href="#" class="project-link">LIVE_DEMO →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-number">PROJECT_03</div>
+                    <h3 class="project-title">Your Project Name</h3>
+                    <p class="project-desc">Add your project description here. Describe what technologies you used and what problems it solves.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">WebGL</span>
+                        <span class="tag">Three.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">VIEW_CODE →</a>
+                        <a href="#" class="project-link">LIVE_DEMO →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">[04]</span>
+                <span class="title-text">ESTABLISH.CONNECTION</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div class="info-details">
+                            <h3 class="info-title">EMAIL</h3>
+                            <a href="mailto:siliverisumanthkumar@gmail.com" class="info-value">siliverisumanthkumar@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">💼</div>
+                        <div class="info-details">
+                            <h3 class="info-title">LINKEDIN</h3>
+                            <a href="https://www.linkedin.com/in/sumanth-kumar-3230ab362" target="_blank" rel="noopener noreferrer" class="info-value">Connect with me</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🔗</div>
+                        <div class="info-details">
+                            <h3 class="info-title">SOCIAL</h3>
+                            <div class="social-links">
+                                <!-- Add your social media links here -->
+                                <a href="#" class="social-link" title="GitHub">GitHub</a>
+                                <a href="#" class="social-link" title="Twitter">Twitter</a>
+                                <a href="#" class="social-link" title="Instagram">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-terminal">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">contact.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="code-line"><span class="comment">// Ready to collaborate?</span></p>
+                            <p class="code-line"><span class="keyword">const</span> <span class="variable">message</span> = {</p>
+                            <p class="code-line indent-1">from: <span class="string">"You"</span>,</p>
+                            <p class="code-line indent-1">to: <span class="string">"S. Sumanth Kumar"</span>,</p>
+                            <p class="code-line indent-1">subject: <span class="string">"Let's work together!"</span></p>
+                            <p class="code-line">};</p>
+                            <p class="code-line"></p>
+                            <p class="code-line"><span class="function">sendMessage</span>(message);</p>
+                            <p class="code-line"><span class="comment">// → Message sent successfully ✓</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span class="bracket">&lt;</span>
+                    Designed & Built by S. Sumanth Kumar
+                    <span class="bracket">/&gt;</span>
+                </p>
+                <p class="footer-year">© 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
